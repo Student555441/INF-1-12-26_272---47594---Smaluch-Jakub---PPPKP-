@@ -18,7 +18,9 @@ def is_less(a, b):
 
 def is_between(value, lower, upper):
     if lower <= value <= upper:
-        return "between"
+        return True
+    else:
+        return False
     # Check if value is between lower and upper, including both ends.
     pass
 
@@ -35,9 +37,10 @@ def compare(a, b):
 
 
 def are_all_equal(values):
-    # Check if all values are the same.
+    return all(v == values[0] for v in values)
+        # Check if all values are the same.
     pass
-
+ 
 
 def max_of_three(a, b, c):
     return max(a, b, c)
