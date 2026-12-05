@@ -25,11 +25,11 @@ def is_between(value, lower, upper):
 
 def compare(a, b):
     if a < b:
-        return "Less"
+        return "less"
     elif a == b:
-        return "Equal"
+        return "equal"
     elif a > b:
-        return "Upper"
+        return "greater"
     # Return whether a is less than, equal to, or greater than b.
     pass
 
@@ -40,5 +40,6 @@ def are_all_equal(values):
 
 
 def max_of_three(a, b, c):
+    return max(a, b, c)
     # Return the largest of the three values.
     pass
