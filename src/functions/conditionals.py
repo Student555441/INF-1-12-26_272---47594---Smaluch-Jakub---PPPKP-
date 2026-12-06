@@ -101,14 +101,30 @@ def is_leap_year(year):
 
 def ticket_price(age, is_student):
     if age < 18:
-        return "5"
-    else 
+        return 5
+    elif is_student:
+        return 10
+    else:
+        return 20
+        
+  
     # Return 5 for age below 18. Otherwise check is_student inside that branch (nested if):
     # return 10 for students and 20 for everyone else.
     pass
 
 
 def http_status(code):
+    match code:
+        case 200:
+            return "OK"
+        case 404:
+            return "Not Found"
+        case 500 | 502 | 503:
+            return "Server Error"
+        case c if 400 <= c <= 499:
+            return "Client Error"
+        case _:
+            return "Unknown" 
     # Use match/case: 200 -> "OK", 404 -> "Not Found", 500 | 502 | 503 -> "Server Error",
     # any other code from 400 to 499 -> "Client Error" (a case with a guard: case c if ...),
     # anything else -> "Unknown" (the wildcard case _).
