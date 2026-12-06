@@ -1,4 +1,10 @@
 def sign(value):
+    if value > 0:
+        return 1
+    elif value < 0:
+        return -1
+    elif value == 0:
+        return 0;
     # Return -1, 0, or 1 based on value.
     pass
 
