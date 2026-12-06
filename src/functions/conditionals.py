@@ -121,7 +121,7 @@ def http_status(code):
             return "Not Found"
         case 500 | 502 | 503:
             return "Server Error"
-        case c if 400 <= c <= 499:
+        case c if 400 <= c <= 500:
             return "Client Error"
         case _:
             return "Unknown" 
